@@ -1,0 +1,19 @@
+I have a little bit of different approach of doing day-to-day tasks as a Software Developer.....
+Day starts with check emails, check twitter, open GitHub account, check stack overflow, check scrum, check instant messaging and dev-group message and reply (~10-30 minutes)
+
+Make a list of tasks with prioritization in google-keep notes with time and setup alarm in every 2 hours or on specific time ( Scrum Meeting Time, Lunch Time, Testing Time, Creating Pull request time, grabbing water and coffee) (~10-20 minutes)
+
+Start with coding or solving the major problems of project at least make it obvious that I have done something for today if could not come back later (~ 2 hours)
+
+It's now lunch time and start opening Medium App and reading articles that I am interested in.. mostly Machine Learning, Deep Learning and AI stuff...
+
+Back to work and ready for scrum meeting and make a list of things that I need to ask.. if not sometime just be active listener to other.. whatever situation comes through....
+
+Spend another two hours happy coding ; it could be either continuing left-over task or implementing new feature. Similarly, testing, deploying and or checking the lines of code how to make it short and simple before merging and pushing to Git/TFS
+
+Finally, ready for another scrum, document the tasks, create pull request if necessary, little bit of coding house-keeping task (merging and updating scrum) and highlight some features or problems that could not be finished for next day...
+
+That's it................
+
+
+
