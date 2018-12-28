@@ -1,0 +1,16 @@
+Welcome to the DevOps-Day wiki!
+# DevOps-Day
+
+Time Management:
+
+Developers, Software Engineers, QA Tester, UX/UI Designer, Stakeholders
+
+Roughly 20% of total time (1.6 hrs) should spend in meeting. This includes, scrum meeting, conference calls with Onsite or offshore team, standup time and so on.
+
+About 50% time (4 hours) should spend on solving problems which includes designing, analyzing, writing code, testing, bug-fixing, reporting and so on. 
+
+Next 10% time (0.8 hours) should spend on communicating which includes Email communication, chatting and so on. 
+
+Finaly 20% (1.6 housrs) goes in Transit and Spare which includes preparing coffee and drinking, breaks (30 minutes), using toilet and hand washing, mobile screening (social media), news and media gossip, commenting other behavious or dress-up blah blah.....
+
+
