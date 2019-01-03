@@ -42,15 +42,24 @@ start command is not a user defined script name, so you may not need to specify 
 So, all the below commands work similar!
 
 `npm start`
+
 `npm run start`
+
 `yarn start`
+
+
 `yarn run start`
+
 If you have a user defined script named 'app':
 
 `npm app (Does not work!)`
+
 `npm run app (Works!)`
+
 `yarn app (Works!)`
+
 `yarn run app (Works!)`
+
 Note: By default start runs node server.js in case not explicitly defined.
 
 For detail check it out [here](https://yarnpkg.com/lang/en/docs/cli/run/).
